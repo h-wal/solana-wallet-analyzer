@@ -1,0 +1,20 @@
+venv/
+.venv/
+.env
+.env.*
+
+__pycache__/
+*.pyc
+
+# IDE / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local cache and large JSON dumps
+cache/
+*.json
+
+# Logs and scratch data
+*.log
+tmp/
